@@ -100,7 +100,7 @@ def rt(B,W,K,s,q,gp):
  mv=gn(B,W,K,s)
  if len(mv)==1:return mv[0]
  Z[3]=gp
- n=(B|W).bit_count();L=6000 if n>=17 else 10000 if n>=11 else 18000;o=[(0,m) for m in mv];bs=mv[0]
+ n=(B|W).bit_count();L=4000 if n>=17 else 7000 if n>=11 else 12000;o=[(0,m) for m in mv];bs=mv[0]
  for d in range(1,64):
   Z[2]=0 if d==1 else L;Z[0]=0;Z[1]=0;al=-T-1
   for i,(_,m) in enumerate(o):
